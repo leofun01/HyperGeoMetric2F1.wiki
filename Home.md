@@ -1,5 +1,7 @@
 Welcome to the HyperGeoMetric2F1 wiki!
 
+[[blob/master/Wiki/Loading.png|alt=Loading]]
+
 [[https://github.com/leofun01/HyperGeoMetric2F1/blob/master/Wiki/Loading.png|alt=Loading]]
 
 [[https://github.com/leofun01/HyperGeoMetric2F1/blob/master/Wiki/Start.png|alt=Start]]
